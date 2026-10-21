@@ -20,6 +20,9 @@
   }
 }
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;}
+.wrap{min-width:0;}
+#answer-box{max-width:100%; overflow-wrap:anywhere;}
 body{
   margin:0; background:var(--bg); color:var(--fg);
   font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP",serif;
@@ -57,6 +60,8 @@ button:disabled{opacity:.5; cursor:default;}
 .answer{
   background:var(--card); border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow);
   padding:1.2rem 1.3rem; margin:1.6rem 0; white-space:pre-wrap; font-size:.98rem;
+  /* 長いURL・英単語が、携帯の画面幅を超えて右端で切れないように、折り返す（2026-10-21） */
+  overflow-wrap:anywhere; word-break:break-word; max-width:100%;
 }
 .continue-btn{display:block; width:100%; margin:0;}
 .muted{color:var(--muted); font-size:.9rem;}
