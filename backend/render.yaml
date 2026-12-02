@@ -13,7 +13,9 @@ services:
         sync: false
       - key: GMAIL_FROM
         sync: false
-      - key: OWNER_EMAIL
+      - key: GMAIL_CLIENT_ID
         sync: false
-      - key: SENDGRID_API_KEY
+      - key: GMAIL_CLIENT_SECRET
+        sync: false
+      - key: GMAIL_REFRESH_TOKEN
         sync: false
